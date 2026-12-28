@@ -1,6 +1,6 @@
 ### Hi, I'm Marion 👋
 
-Final-year engineering student at **IMT Atlantique** (Applied Mathematics & Financial Markets), with a Bachelor's degree in Physics. Incoming **MSc Financial Technology** student at Imperial College London.
+Final-year engineering student at **IMT Atlantique** (Applied Mathematics & Financial Markets), with a Bachelor's degree in Physics.
 
 Looking for a **6-month internship from March 2027** in quantitative finance, structuring, trading or data science.
 
